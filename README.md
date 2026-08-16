@@ -1,16 +1,21 @@
 ## Hi there 👋
+ 
+I am [Oreoluwa]([https://www.linkedin.com/in/oreoluwalasisi])
 
-<!--
-**vee234o/vee234o** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I lead teams through complex projects and build systems that save time. Focused on cross-functional planning, team coordination, and automation that removes friction from workflows.
+ 
+---
+ 
+## Focus Areas
+ 
+- **Team Leadership**: Cross-functional project planning, team coordination, process optimization
+- **Productivity & Automation**: Building tools and systems that reclaim time
+- **ML Products**: Churn prediction, classification, insurance risk, stress detection (supporting work)
+ 
+---
+ 
+## Stack
+ 
+**Languages**: Python, SQL 
+**ML/Data**: streamlit, scikit-learn, pandas  
+**Tools**: Git, Docker, Jupyter, Notion 
