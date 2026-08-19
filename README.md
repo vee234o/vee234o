@@ -1,5 +1,4 @@
-## Hi there 👋
-I am [Oreoluwa]([https://www.linkedin.com/in/oreoluwalasisi]).
+Hi, I am [Oreoluwa]([https://www.linkedin.com/in/oreoluwalasisi]).
 
 I lead teams through complex projects and build systems that save time. Focused on cross-functional planning, team coordination, and automation that removes friction from workflows.
 
